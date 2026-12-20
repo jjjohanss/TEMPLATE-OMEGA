@@ -1,0 +1,58 @@
+{
+  "rewrites": [
+    {
+      "source": "/wp-import-proxy/wp-json/:path*",
+      "destination": "https://farislee.com/wp-json/:path*"
+    },
+    {
+      "source": "/wp-import-proxy/wp-content/:path*",
+      "destination": "https://farislee.com/wp-content/:path*"
+    },
+    {
+      "source": "/wp-import-proxy/flcontent/:path*",
+      "destination": "https://farislee.com/flcontent/:path*"
+    },
+    {
+      "source": "/(.*)",
+      "destination": "/spa.html"
+    }
+  ],
+  "headers": [
+    {
+      "source": "/Dashboard-confidential-4",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow"
+        }
+      ]
+    },
+    {
+      "source": "/dashboard-confidential-4",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow"
+        }
+      ]
+    },
+    {
+      "source": "/wp-import-proxy/(.*)",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow"
+        }
+      ]
+    },
+    {
+      "source": "/videos/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=5184000, immutable"
+        }
+      ]
+    }
+  ]
+}
